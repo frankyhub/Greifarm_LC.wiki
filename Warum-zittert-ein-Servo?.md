@@ -17,7 +17,7 @@ In einem Hobbyservo stecken ein kleiner Gleichstrommotor, ein Getriebe, ein Pote
 | -------- |-------- |-------- |-------- |
 
 
-Symptome und mögliche Ursachen
+## Symptome und mögliche Ursachen
 
 
 |Symptom	|Mögliche Ursache|	Erster Schritt|
