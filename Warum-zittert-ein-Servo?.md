@@ -7,8 +7,7 @@ In einem Hobbyservo stecken ein kleiner Gleichstrommotor, ein Getriebe, ein Pote
 
 
 | Eigenschaft | SG90 | MG90S |MG996R   |
-| -------- |-------- |-------- |-------- |
-			
+| -------- |-------- |-------- |-------- |			
 |Betriebsspannung|	4,8–6 V|	4,8–6 V|	4,8–7,2 V|
 |Getriebe	|Kunststoff	|Metall|	Metall|
 |Drehmoment (4,8 V)|	ca. 1,8 kg·cm|	ca. 1,8 kg·cm	|ca. 9,4 kg·cm|
